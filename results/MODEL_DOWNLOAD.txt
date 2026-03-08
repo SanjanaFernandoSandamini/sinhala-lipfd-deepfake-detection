@@ -1,0 +1,3 @@
+Model too large for GitHub (>100MB).
+Download from Google Drive:
+Path: MyDrive/sinhala_lipfd_outputs/sinhala_lipfd_best.pth

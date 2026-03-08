@@ -1,0 +1,17 @@
+Sinhala LipFD Deepfake Detection — Results
+==================================================
+
+Best Epoch : 9
+Val AUC    : 1.0000
+Val Acc    : 0.9903
+Val F1     : 0.9913
+
+Classification Report:
+              precision    recall  f1-score   support
+
+        Real       1.00      0.98      0.99       321
+        Fake       0.98      1.00      0.99       397
+
+    accuracy                           0.99       718
+   macro avg       0.99      0.99      0.99       718
+weighted avg       0.99      0.99      0.99       718
